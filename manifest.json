@@ -1,0 +1,16 @@
+{
+  "name": "Keph AI",
+  "short_name": "Keph AI",
+  "description": "Intelligence Artificielle créée par Tapouh Ndjanfang Kephren Adie",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f0f4f9",
+  "theme_color": "#1a73e8",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
